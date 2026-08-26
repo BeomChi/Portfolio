@@ -6,6 +6,7 @@
 ## Portfolio
 
 [📄 Portfolio PDF](./portfolio/Portfolio.pdf)
+[📄 Protfolio PPT](https://docs.google.com/presentation/d/1UyqaEU4uEhbgmY2sqGwvwatOCkBUjSDX/edit?usp=sharing&ouid=104687916630786386501&rtpof=true&sd=true)
 
 ---
 
