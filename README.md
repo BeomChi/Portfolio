@@ -20,7 +20,6 @@
 WinAPI와 C++를 기반으로 제작한 HoloCure 클론 프로젝트입니다.
 
 **주요 구현**
-
 - Scene 기반 게임 구조 및 게임 루프
 - Input / Sound / Resource 관리
 - Player / Monster FSM
@@ -32,7 +31,6 @@ WinAPI와 C++를 기반으로 제작한 HoloCure 클론 프로젝트입니다.
 - 게임 내 발생한 수명 및 컨테이너 수정 문제 디버깅
 
 **개발 과정에서 학습한 내용**
-
 - 객체 수명과 포인터 관리
 - RAII 및 스마트 포인터
 - STL 컨테이너 활용
